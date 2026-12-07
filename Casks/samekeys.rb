@@ -1,6 +1,6 @@
 cask "samekeys" do
-  version "1.5.1"
-  sha256 "4025d4478d37cb4bfefe1c29feb6bd19432d758a44e1bb0897499e0238712198"
+  version "1.5.2"
+  sha256 "5f688e242d5b5d31c15676fa3ac5d9e75f258616b514ec154eb0777e005d696d"
 
   url "https://github.com/lynnjeans/samekeys/releases/download/v#{version}/SameKeys-#{version}.dmg"
   name "SameKeys"
